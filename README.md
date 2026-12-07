@@ -1,7 +1,7 @@
 ### Merhaba, ben Ali Tuna Sönmez 👋
 
-<p><a href="#türkçe"><img src="https://img.shields.io/badge/TR-T%C3%BCrk%C3%A7e-0b7a52?style=for-the-badge" alt="Türkçe"></a> <a href="#english"><img src="https://img.shields.io/badge/EN-English-0b7a52?style=for-the-badge" alt="English"></a></p>
-<a id="türkçe"></a>
+<p><a href="#tr"><kbd><b>TR</b> · Türkçe</kbd></a> <a href="#english"><kbd><b>EN</b> · English</kbd></a></p>
+<a id="tr"></a>
 
 
 **İş analitiği ve raporlama** · Ham ve dağınık veriyi iş kararlarına yön veren raporlara dönüştürüyorum.
